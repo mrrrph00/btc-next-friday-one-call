@@ -5,23 +5,24 @@ Writes one line to entry.txt in the output directory: a single exact
 Bitcoin USD price for Friday 18 December 2026 and the one reason
 behind it.
 
-Market read on Sunday 13 December 2026 (spot about $47,670):
-Bitcoin rebounded roughly 10% on the week from near $40,800, was
-rejected at $51,055 just before Wednesday's Federal Reserve rate
-hike, and the week's $571M of spot ETF inflows came from a single
-fund, Fidelity's FBTC (+$606M), which then sold $121M on Friday
-as the complex flipped to a $197M outflow. The bid that lifted
-the price is already leaving, so the call sits below spot.
+Market read, refreshed Monday 14 December 2026 (spot $47,511):
+Bitcoin rebounded from near $40,864 on 5 December, was rejected
+near $51,055, and the week's $571M of spot ETF inflows came from
+a single fund, Fidelity's FBTC (+$606M, more than the whole
+complex), which then sold $121M on Friday as the complex flipped
+to a $197M outflow. The only bid that lifted the price is
+already leaving, so the call sits below spot.
 """
 
 import os
 import sys
 
 # One exact number, one reason: the single-fund ETF bid reversing.
+# The spot anchor makes the direction checkable at a glance.
 LINE = (
-    "BTC $46,850 on Friday, Dec 18: last week's $571M ETF inflow "
-    "was one fund, FBTC +$606M, and that fund sold $121M Friday. "
-    "The bid is leaving."
+    "BTC $46,850 on Friday, Dec 18, below $47,511 spot: last "
+    "week's $571M ETF inflow was one fund, FBTC +$606M, and it "
+    "sold $121M Friday. The only bid is leaving."
 )
 
 MAX_CHARS = 160
